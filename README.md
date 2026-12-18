@@ -21,9 +21,9 @@ defines an assumption-transfer check: every assumption used in analysis must
 survive into the fabrication instructions. No harness or shop procedure is
 added until that check is specified and reviewed.
 
-A candidate local consumer is a Bambu Lab X1 Carbon in Denver, where a Maker
-teammate handles 3D printing. The lab stays generic. That printer is not a
-required fixture, and the lab does not invent additional shop hardware.
+A candidate local consumer is a desktop FDM 3D printer operated locally. The
+lab stays generic. That printer is not a required fixture, and the lab does not
+invent additional shop hardware.
 
 ## Ownership
 
@@ -46,3 +46,8 @@ release a part.
 Generated runs belong in ignored `runs/`; compact reviewed records belong in
 `evidence/`. New experiments use the OpenSpec change structure. No experiment
 adapter or harness is added until its change is reviewed.
+
+## License
+
+Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your
+option.

@@ -30,8 +30,8 @@ not a workload to reproduce and not a source of numeric targets.
 
 Each new lane needs a named consumer, a pinned baseline, independent
 correctness conditions and finite resource limits. A candidate local consumer
-is a Bambu Lab X1 Carbon in Denver; the lab does not treat that machine as
-required, and it does not invent additional hardware.
+is a desktop FDM 3D printer; the lab does not treat that machine as required,
+and it does not invent additional hardware.
 
 No roadmap item creates a production dependency, a shop procedure or a
 qualification automatically.
